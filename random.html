@@ -1,0 +1,22 @@
+<body>
+    <p>Random password is:<span id="show"></span></p>
+    <button onclick="generate()">GENERATE PASSWORD</button>
+    <script>
+        function generate()
+        {
+            //console.log(Math.floor(Math.random()*18))
+
+            passwordList="abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789@#$"
+            password=[]
+            //console.log(passwordList.chatAt(60))
+            for(i=1;i<9;i++){
+                var randomNumber=Math.floor(Math.random()*passwordList.length)
+                var randomCharacter=passwordList.charAt(randomNumber)
+                password.push(randomCharacter)
+            }
+            password=password.join("")
+            console.log(password)
+            document.getElementById("show").innerHTML=password
+        }
+    </script>
+</body>
